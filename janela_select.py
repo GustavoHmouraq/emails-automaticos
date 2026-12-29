@@ -1,4 +1,6 @@
 import customtkinter as ctk
+import smtplib
+
 
 def abrir_janela(app):
     app.withdraw()
