@@ -13,8 +13,8 @@ def abrir_janela(app):
 
     botao = ctk.CTkButton(
         janela,
-        text="Voltar",
-        command=voltar
+        text="Iniciar",
+        command=voltar, hover_color= "blue"
     )
 
     botao.pack(pady=50)

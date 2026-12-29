@@ -26,7 +26,7 @@ senha.pack(pady = 10, padx = 10)
 
 
 #button
-button = ctk.CTkButton(app, text= "Iniciar", hover_color= "Green", command = lambda: abrir_janela(app))
+button = ctk.CTkButton(app, text= "Iniciar", hover_color= "Blue", command = lambda: abrir_janela(app))
 button.pack(pady = 10, padx =10)
 
 
