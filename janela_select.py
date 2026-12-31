@@ -1,22 +1,16 @@
 import customtkinter as ctk
-import smtplib
+ 
 
 
-def abrir_janela(app):
-    app.withdraw()
+import customtkinter as ctk
 
+def abrir_janela(app, email, senhaa):
     janela = ctk.CTkToplevel(app)
     janela.geometry("500x400")
-    janela.title("Segunda janela")
+    janela.title("Painel principal")
 
-    def voltar():
-        janela.destroy()
-        app.deiconify()
-
-    botao = ctk.CTkButton(
-        janela,
-        text="Iniciar",
-        command=voltar, hover_color= "blue"
-    )
-
-    botao.pack(pady=50)
+    texto = ctk.CTkLabel(janela, text=f"Bem-vindo, email: {email}")
+    texto.pack(pady=10)
+    
+    texto1 = ctk.CTkLabel(janela, text=f"senha: {senhaa}")
+    texto1.pack(pady=0)
